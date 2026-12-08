@@ -1,0 +1,9 @@
+{
+  "name": "advice-fresh-start-20261208",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "license": "MIT"
+}
